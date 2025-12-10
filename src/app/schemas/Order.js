@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import Category from '../models/Category';
+import Category from '../models/Category.js'; // caminho corrigido
 
 const OrderSchema = new mongoose.Schema(
   {
@@ -44,6 +44,7 @@ const OrderSchema = new mongoose.Schema(
     status: {
       type: String,
       required: true,
+      default: 'Pedido realizado com sucesso!',
     },
   },
   { timestamps: true },
